@@ -1,34 +1,28 @@
 # CalcPro
 
-A soft clay (neumorphic) calculator for the web with Basic and Scientific modes. It uses the same math engine as the Android app.
+A soft, neumorphic calculator for the web with Basic and Scientific modes.
 
 **Live:** https://mostakim99m.github.io/CalcPro/
 
+<p align="center"><img src="docs/screenshot.png" alt="CalcPro" width="560"></p>
+
 ## Features
 
-- **Basic and Scientific modes:** sin, cos, tan, ln, log, √, x², ^, π, with DEG / RAD.
-- **Live result** while you type, and thousands separators.
-- **Smart keys:** one ( ) key that opens or closes brackets by itself; `%` works like on a phone (`200 + 10%` = 220).
-- **Edit anywhere:** tap the expression to move the cursor; hold ⌫ to keep deleting.
-- **History:** the last 100 calculations, grouped by day. Tap to reuse, long-press to delete, or clear all.
-- **Copy:** long-press the result after `=`.
-- **Light and dark** theme, following your device.
-- **Keyboard support on desktop:** digits, `+ - * /`, `Enter`, `Backspace`, `Esc`.
-- One single HTML file, nothing to install, no account.
+- Live result while typing, with thousands separators.
+- Scientific functions (sin, cos, tan, ln, log, √, xʸ, π) with DEG/RAD.
+- Smart brackets and phone-style percentages; tap to move the cursor.
+- History of the last 100 calculations; long-press a result to copy it.
+- Light and dark themes; full keyboard support on desktop.
 
-## How to use
+## Usage
 
-- Open the **Live** link on your phone or PC. On a phone, *Add to Home screen* makes it feel like an app.
-- Or download `index.html` and open it in any browser.
+1. Open the live link on any phone or computer, or open `index.html` directly.
+2. On a phone, use **Add to Home screen** for an app-like experience.
 
 ## Privacy
 
-- Everything runs in your browser. History is stored only on your device (browser local storage).
-
-## বাংলায় সংক্ষেপে
-
-নরম মাটির মতো (neumorphic) দেখতে ওয়েব ক্যালকুলেটর, Basic আর Scientific দুই মোডে। টাইপ করার সাথে সাথে উত্তর দেখায়, শেষ ১০০টা হিসাব History-তে থাকে। Live লিংক খুলেই ফোন বা পিসিতে চালানো যায়, কিছু ইনস্টল করতে হয় না।
+- Runs entirely in the browser; history is stored only on your device.
 
 ---
 
-Made by **Mostakim Alam**
+Developed by **Mostakim Alam**
