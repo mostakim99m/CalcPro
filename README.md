@@ -23,10 +23,6 @@ A soft, neumorphic calculator for the web with Basic and Scientific modes.
 
 - Runs entirely in the browser; history is stored only on your device.
 
-## Updating
-
-Upload a new `.html` file (any name) or a `.zip` of the site to the repo root (**Add file › Upload files**). It is put in place as `index.html` and GitHub Pages updates automatically.
-
 ---
 
 Developed by **Mostakim Alam**
